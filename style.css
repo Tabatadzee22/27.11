@@ -1,0 +1,87 @@
+body {
+  background-color: #f2f2f2;
+  font-family: sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.card-container {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  max-width: 920px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.card {
+  flex: 1;
+  padding: 48px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.sedan {
+  background-color: #e38826;
+}
+
+.suv {
+  background-color: #006970;
+}
+
+.luxury {
+  background-color: #004241;
+}
+
+.card-icon {
+  width: 64px;
+  height: 40px;
+  margin-bottom: 35px;
+}
+
+.card h2 {
+  color: #ffffff;
+  font-size: 36px;
+  margin-bottom: 25px;
+  font-weight: 700;
+}
+
+.card p {
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 15px;
+  line-height: 1.6;
+  margin-bottom: 80px;
+}
+
+.btn {
+  background-color: #ffffff;
+  border: 2px solid #ffffff;
+  border-radius: 25px;
+  padding: 14px 30px;
+  font-weight: 700;
+  font-size: 15px;
+  cursor: pointer;
+  width: fit-content;
+  transition: 0.2s;
+}
+
+.sedan-btn {
+  color: #e38826;
+}
+
+.suv-btn {
+  color: #006970;
+}
+
+.luxury-btn {
+  color: #004241;
+}
+
+.btn:hover {
+  background-color: transparent;
+  color: #ffffff;
+}
